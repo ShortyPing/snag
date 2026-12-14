@@ -16,6 +16,6 @@ reqwest = { version = "0.13.5", features = ["blocking", "cookies"] }
 serde_json = "1.0.151"
 regex = "1.13.1"
 glob = "0.3.4"
-walkdir = "2.5.0"
+walkdir = "3.1.1"
 base64 = "0.23.1"
 cookie_store = "0.22.1"
